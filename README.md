@@ -35,3 +35,4 @@ For example, `core:clean` removes `build` folder only from the `core` project.
 # neskora-zrazka
 # neskora-zrazka
 # neskora-zrazka
+# neskora-zrazka
