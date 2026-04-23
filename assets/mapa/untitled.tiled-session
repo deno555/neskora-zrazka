@@ -1,0 +1,121 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "mapa4.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "chocojaxComm.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "forest.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "grass.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "mapa.tmx": {
+            "scale": 3.8870833333333334,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 120.0128631150177,
+                "y": 120.01286311501767
+            }
+        },
+        "mapa1.tmx": {
+            "scale": 1.877734375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 255.8934886623674,
+                "y": 127.54732681506138
+            }
+        },
+        "mapa2.tmx": {
+            "scale": 1.877734375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 255.8934886623674,
+                "y": 128.07988350322447
+            }
+        },
+        "mapa3.tmx": {
+            "scale": 1.877734375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 255.8934886623674,
+                "y": 128.07988350322447
+            }
+        },
+        "mapa4.tmx": {
+            "scale": 1.877734375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 255.8934886623674,
+                "y": 128.07988350322447
+            }
+        },
+        "mountain.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 32
+        },
+        "tileset2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "water.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/denis/Desktop/Denis/skola/oop/projekt/NeskoraZrazka/assets",
+    "map.height": 16,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 32,
+    "openFiles": [
+        "mapa1.tmx",
+        "chocojaxComm.tsx",
+        "mapa2.tmx",
+        "mapa3.tmx",
+        "grass.tsx",
+        "forest.tsx",
+        "mountain.tsx",
+        "water.tsx",
+        "mapa4.tmx"
+    ],
+    "project": "untitled.tiled-project",
+    "property.type": "int",
+    "recentFiles": [
+        "mapa1.tmx",
+        "chocojaxComm.tsx",
+        "mapa2.tmx",
+        "mapa3.tmx",
+        "grass.tsx",
+        "forest.tsx",
+        "mountain.tsx",
+        "water.tsx",
+        "mapa4.tmx",
+        "tileset2.tsx",
+        "test.tsx",
+        "mapa.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 0
+}
